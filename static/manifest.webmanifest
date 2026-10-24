@@ -1,0 +1,10 @@
+{
+	"name": "ITEM BAG",
+	"short_name": "ITEM BAG",
+	"description": "Look up Japanese Gen I item names and track your bag and PC box.",
+	"start_url": "/",
+	"display": "standalone",
+	"background_color": "#f2f2f2",
+	"theme_color": "#171717",
+	"icons": [{ "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}

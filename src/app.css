@@ -1,0 +1,161 @@
+@import '@fontsource/press-start-2p/400.css';
+
+/* Neutral grayscale palettes. */
+:root,
+[data-theme='light'] {
+	color-scheme: light;
+	--bg: #f2f2f2;
+	--panel: #ffffff;
+	--input: #ffffff;
+	--ink: #171717;
+	--ink-soft: #6b6b6b;
+	--border: #171717;
+	--shadow: #d4d4d4;
+	--accent: #e0e0e0;
+	--primary: #171717;
+	--primary-ink: #ffffff;
+	--focus: #525252;
+	--select: #e8e8e8;
+	--font-ui: system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif;
+}
+
+[data-theme='dark'] {
+	color-scheme: dark;
+	--bg: #111111;
+	--panel: #1a1a1a;
+	--input: #141414;
+	--ink: #ededed;
+	--ink-soft: #a1a1a1;
+	--border: #ededed;
+	--shadow: #333333;
+	--accent: #3a3a3a;
+	--primary: #ededed;
+	--primary-ink: #111111;
+	--focus: #a1a1a1;
+	--select: #2a2a2a;
+}
+
+*,
+*::before,
+*::after {
+	box-sizing: border-box;
+}
+
+html,
+body {
+	margin: 0;
+	background: var(--bg);
+	color: var(--ink);
+	font-family: 'Press Start 2P', monospace;
+	font-size: 10px;
+	line-height: 1.8;
+	-webkit-font-smoothing: none;
+}
+
+:focus-visible {
+	outline: 3px solid var(--focus);
+	outline-offset: 2px;
+}
+
+h1,
+h2,
+h3 {
+	margin: 0 0 8px;
+	font-weight: normal;
+	font-size: 12px;
+	letter-spacing: 1px;
+}
+
+p {
+	margin: 4px 0;
+}
+
+.jp {
+	font-family: 'Hiragino Kaku Gothic ProN', 'Hiragino Sans', 'Yu Gothic', 'Meiryo', 'Noto Sans JP', sans-serif;
+	font-weight: 700;
+}
+
+.muted {
+	color: var(--ink-soft);
+}
+
+.frame {
+	background: var(--panel);
+	border: 4px solid var(--border);
+	box-shadow: 6px 6px 0 var(--shadow);
+	padding: 14px;
+}
+
+.btn {
+	font-family: var(--font-ui);
+	font-size: 13px;
+	font-weight: 600;
+	letter-spacing: 0.02em;
+	color: var(--ink);
+	background: var(--panel);
+	border: 3px solid var(--border);
+	box-shadow: 3px 3px 0 var(--shadow);
+	padding: 8px 12px;
+	cursor: pointer;
+	white-space: nowrap;
+}
+
+.btn:hover {
+	background: var(--select);
+}
+
+.btn:active {
+	transform: translate(2px, 2px);
+	box-shadow: 1px 1px 0 var(--shadow);
+}
+
+.btn.primary {
+	background: var(--primary);
+	color: var(--primary-ink);
+}
+
+.btn.primary:hover {
+	background: var(--primary);
+	opacity: 0.85;
+}
+
+.btn.active {
+	background: var(--select);
+}
+
+.btn:disabled {
+	opacity: 0.5;
+	cursor: not-allowed;
+}
+
+.field {
+	font: inherit;
+	width: 100%;
+	padding: 10px;
+	color: var(--ink);
+	background: var(--input);
+	border: 3px solid var(--border);
+}
+
+.field.small {
+	width: 90px;
+}
+
+.jp-field {
+	font-family: 'Hiragino Kaku Gothic ProN', 'Hiragino Sans', 'Yu Gothic', 'Meiryo', 'Noto Sans JP', sans-serif;
+	font-size: 16px;
+}
+
+.toolbar {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	align-items: center;
+	margin: 10px 0;
+}
+
+.toolbar label {
+	display: flex;
+	gap: 6px;
+	align-items: center;
+}

@@ -1,0 +1,794 @@
+[
+	{
+		"id": 1,
+		"english": "Master Ball",
+		"japanese": "マスターボール",
+		"romaji": "masutaabooru"
+	},
+	{
+		"id": 2,
+		"english": "Ultra Ball",
+		"japanese": "ハイパーボール",
+		"romaji": "haipaabooru"
+	},
+	{
+		"id": 3,
+		"english": "Great Ball",
+		"japanese": "スーパーボール",
+		"romaji": "suupaabooru"
+	},
+	{
+		"id": 4,
+		"english": "Poké Ball",
+		"japanese": "モンスターボール",
+		"romaji": "monsutaabooru"
+	},
+	{
+		"id": 5,
+		"english": "Town Map",
+		"japanese": "タウンマップ",
+		"romaji": "taunmappu"
+	},
+	{
+		"id": 6,
+		"english": "Bicycle",
+		"japanese": "じてんしゃ",
+		"romaji": "jitensha"
+	},
+	{
+		"id": 8,
+		"english": "Safari Ball",
+		"japanese": "サファリボール",
+		"romaji": "safuaribooru"
+	},
+	{
+		"id": 9,
+		"english": "Pokédex",
+		"japanese": "ポケモンずかん",
+		"romaji": "pokemonzukan"
+	},
+	{
+		"id": 10,
+		"english": "Moon Stone",
+		"japanese": "つきのいし",
+		"romaji": "tsukinoishi"
+	},
+	{
+		"id": 11,
+		"english": "Antidote",
+		"japanese": "どくけし",
+		"romaji": "dokukeshi"
+	},
+	{
+		"id": 12,
+		"english": "Burn Heal",
+		"japanese": "やけどなおし",
+		"romaji": "yakedonaoshi"
+	},
+	{
+		"id": 13,
+		"english": "Ice Heal",
+		"japanese": "こおりなおし",
+		"romaji": "koorinaoshi"
+	},
+	{
+		"id": 14,
+		"english": "Awakening",
+		"japanese": "ねむけざまし",
+		"romaji": "nemukezamashi"
+	},
+	{
+		"id": 15,
+		"english": "Parlyz Heal",
+		"japanese": "まひなおし",
+		"romaji": "mahinaoshi"
+	},
+	{
+		"id": 16,
+		"english": "Full Restore",
+		"japanese": "かいふくのくすり",
+		"romaji": "kaifukunokusuri"
+	},
+	{
+		"id": 17,
+		"english": "Max Potion",
+		"japanese": "まんたんのくすり",
+		"romaji": "mantannokusuri"
+	},
+	{
+		"id": 18,
+		"english": "Hyper Potion",
+		"japanese": "すごいキズぐすり",
+		"romaji": "sugoikizugusuri"
+	},
+	{
+		"id": 19,
+		"english": "Super Potion",
+		"japanese": "いいキズぐすり",
+		"romaji": "iikizugusuri"
+	},
+	{
+		"id": 20,
+		"english": "Potion",
+		"japanese": "キズぐすり",
+		"romaji": "kizugusuri"
+	},
+	{
+		"id": 29,
+		"english": "Escape Rope",
+		"japanese": "あなぬけのヒモ",
+		"romaji": "ananukenohimo"
+	},
+	{
+		"id": 30,
+		"english": "Repel",
+		"japanese": "むしよけスプレー",
+		"romaji": "mushiyokesupuree"
+	},
+	{
+		"id": 31,
+		"english": "Old Amber",
+		"japanese": "ひみつのコハク",
+		"romaji": "himitsunokohaku"
+	},
+	{
+		"id": 32,
+		"english": "Fire Stone",
+		"japanese": "ほのおのいし",
+		"romaji": "honoonoishi"
+	},
+	{
+		"id": 33,
+		"english": "Thunderstone",
+		"japanese": "かみなりのいし",
+		"romaji": "kaminarinoishi"
+	},
+	{
+		"id": 34,
+		"english": "Water Stone",
+		"japanese": "みずのいし",
+		"romaji": "mizunoishi"
+	},
+	{
+		"id": 35,
+		"english": "HP Up",
+		"japanese": "マックスアップ",
+		"romaji": "makkusuappu"
+	},
+	{
+		"id": 36,
+		"english": "Protein",
+		"japanese": "タウリン",
+		"romaji": "taurin"
+	},
+	{
+		"id": 37,
+		"english": "Iron",
+		"japanese": "ブロムヘキシン",
+		"romaji": "buromuhekishin"
+	},
+	{
+		"id": 38,
+		"english": "Carbos",
+		"japanese": "インドメタシン",
+		"romaji": "indometashin"
+	},
+	{
+		"id": 39,
+		"english": "Calcium",
+		"japanese": "リゾチウム",
+		"romaji": "rizochiumu"
+	},
+	{
+		"id": 40,
+		"english": "Rare Candy",
+		"japanese": "ふしぎなアメ",
+		"romaji": "fushiginaame"
+	},
+	{
+		"id": 41,
+		"english": "Dome Fossil",
+		"japanese": "こうらのカセキ",
+		"romaji": "kouranokaseki"
+	},
+	{
+		"id": 42,
+		"english": "Helix Fossil",
+		"japanese": "かいのカセキ",
+		"romaji": "kainokaseki"
+	},
+	{
+		"id": 43,
+		"english": "Secret Key",
+		"japanese": "ひみつのカギ",
+		"romaji": "himitsunokagi"
+	},
+	{
+		"id": 45,
+		"english": "Bike Voucher",
+		"japanese": "ひきかえけん",
+		"romaji": "hikikaeken"
+	},
+	{
+		"id": 46,
+		"english": "X Accuracy",
+		"japanese": "ヨクアタール",
+		"romaji": "yokuataaru"
+	},
+	{
+		"id": 47,
+		"english": "Leaf Stone",
+		"japanese": "リーフのいし",
+		"romaji": "riifunoishi"
+	},
+	{
+		"id": 48,
+		"english": "Card Key",
+		"japanese": "カードキー",
+		"romaji": "kaadokii"
+	},
+	{
+		"id": 49,
+		"english": "Nugget",
+		"japanese": "きんのたま",
+		"romaji": "kinnotama"
+	},
+	{
+		"id": 50,
+		"english": "PP Up",
+		"japanese": "ポイントアップ",
+		"romaji": "pointoappu"
+	},
+	{
+		"id": 51,
+		"english": "Poké Doll",
+		"japanese": "ピッピにんぎょう",
+		"romaji": "pippiningyou"
+	},
+	{
+		"id": 52,
+		"english": "Full Heal",
+		"japanese": "なんでもなおし",
+		"romaji": "nandemonaoshi"
+	},
+	{
+		"id": 53,
+		"english": "Revive",
+		"japanese": "げんきのかけら",
+		"romaji": "genkinokakera"
+	},
+	{
+		"id": 54,
+		"english": "Max Revive",
+		"japanese": "げんきのかたまり",
+		"romaji": "genkinokatamari"
+	},
+	{
+		"id": 55,
+		"english": "Guard Spec.",
+		"japanese": "エフェクトガード",
+		"romaji": "efyekutogaado"
+	},
+	{
+		"id": 56,
+		"english": "Super Repel",
+		"japanese": "シルバースプレー",
+		"romaji": "shirubaasupuree"
+	},
+	{
+		"id": 57,
+		"english": "Max Repel",
+		"japanese": "ゴールドスプレー",
+		"romaji": "goorudosupuree"
+	},
+	{
+		"id": 58,
+		"english": "Dire Hit",
+		"japanese": "クリティカッター",
+		"romaji": "kuriteikatto"
+	},
+	{
+		"id": 59,
+		"english": "Coin",
+		"japanese": "コイン",
+		"romaji": "koin"
+	},
+	{
+		"id": 60,
+		"english": "Fresh Water",
+		"japanese": "おいしいみず",
+		"romaji": "oishiimizu"
+	},
+	{
+		"id": 61,
+		"english": "Soda Pop",
+		"japanese": "サイコソーダ",
+		"romaji": "saikosooda"
+	},
+	{
+		"id": 62,
+		"english": "Lemonade",
+		"japanese": "ミックスオレ",
+		"romaji": "mikkusuore"
+	},
+	{
+		"id": 63,
+		"english": "S.S. Ticket",
+		"japanese": "ふねのチケット",
+		"romaji": "funenochiketto"
+	},
+	{
+		"id": 64,
+		"english": "Gold Teeth",
+		"japanese": "きんのいれば",
+		"romaji": "kinnoireba"
+	},
+	{
+		"id": 65,
+		"english": "X Attack",
+		"japanese": "プラスパワー",
+		"romaji": "purasupawaa"
+	},
+	{
+		"id": 66,
+		"english": "X Defend",
+		"japanese": "ディフェンダー",
+		"romaji": "deifyendaa"
+	},
+	{
+		"id": 67,
+		"english": "X Speed",
+		"japanese": "スピーダー",
+		"romaji": "supiidaa"
+	},
+	{
+		"id": 68,
+		"english": "X Special",
+		"japanese": "スペシャルアップ",
+		"romaji": "supesharuappu"
+	},
+	{
+		"id": 69,
+		"english": "Coin Case",
+		"japanese": "コインケース",
+		"romaji": "koinkeesu"
+	},
+	{
+		"id": 70,
+		"english": "Oak's Parcel",
+		"japanese": "おとどけもの",
+		"romaji": "otodokemono"
+	},
+	{
+		"id": 71,
+		"english": "Itemfinder",
+		"japanese": "ダウジングマシン",
+		"romaji": "daujingu mashin"
+	},
+	{
+		"id": 72,
+		"english": "Silph Scope",
+		"japanese": "シルフスコープ",
+		"romaji": "shirufusukoopu"
+	},
+	{
+		"id": 73,
+		"english": "Poké Flute",
+		"japanese": "ポケモンのふえ",
+		"romaji": "pokemonnofue"
+	},
+	{
+		"id": 74,
+		"english": "Lift Key",
+		"japanese": "エレベータのカギ",
+		"romaji": "erebeetanokagi"
+	},
+	{
+		"id": 75,
+		"english": "Exp.All",
+		"japanese": "がくしゅうそうち",
+		"romaji": "gakushuu souchi"
+	},
+	{
+		"id": 76,
+		"english": "Old Rod",
+		"japanese": "ボロのつりざお",
+		"romaji": "boronotsurizao"
+	},
+	{
+		"id": 77,
+		"english": "Good Rod",
+		"japanese": "いいつりざお",
+		"romaji": "iitsurizao"
+	},
+	{
+		"id": 78,
+		"english": "Super Rod",
+		"japanese": "すごいつりざお",
+		"romaji": "sugoitsurizao"
+	},
+	{
+		"id": 80,
+		"english": "Ether",
+		"japanese": "ピーピーエイド",
+		"romaji": "piipiieido"
+	},
+	{
+		"id": 81,
+		"english": "Max Ether",
+		"japanese": "ピーピーリカバー",
+		"romaji": "piipiirikabaa"
+	},
+	{
+		"id": 82,
+		"english": "Elixer",
+		"japanese": "ピーピーエイダー",
+		"romaji": "piipiieidaa"
+	},
+	{
+		"id": 83,
+		"english": "Max Elixer",
+		"japanese": "ピーピーマックス",
+		"romaji": "piipiimakkusu"
+	},
+	{
+		"id": 196,
+		"english": "HM01",
+		"japanese": "ひでんマシン０１",
+		"romaji": "hidenmashin01"
+	},
+	{
+		"id": 197,
+		"english": "HM02",
+		"japanese": "ひでんマシン０２",
+		"romaji": "hidenmashin02"
+	},
+	{
+		"id": 198,
+		"english": "HM03",
+		"japanese": "ひでんマシン０３",
+		"romaji": "hidenmashin03"
+	},
+	{
+		"id": 199,
+		"english": "HM04",
+		"japanese": "ひでんマシン０４",
+		"romaji": "hidenmashin04"
+	},
+	{
+		"id": 200,
+		"english": "HM05",
+		"japanese": "ひでんマシン０５",
+		"romaji": "hidenmashin05"
+	},
+	{
+		"id": 201,
+		"english": "TM01",
+		"japanese": "わざマシン０１",
+		"romaji": "wazamashin01"
+	},
+	{
+		"id": 202,
+		"english": "TM02",
+		"japanese": "わざマシン０２",
+		"romaji": "wazamashin02"
+	},
+	{
+		"id": 203,
+		"english": "TM03",
+		"japanese": "わざマシン０３",
+		"romaji": "wazamashin03"
+	},
+	{
+		"id": 204,
+		"english": "TM04",
+		"japanese": "わざマシン０４",
+		"romaji": "wazamashin04"
+	},
+	{
+		"id": 205,
+		"english": "TM05",
+		"japanese": "わざマシン０５",
+		"romaji": "wazamashin05"
+	},
+	{
+		"id": 206,
+		"english": "TM06",
+		"japanese": "わざマシン０６",
+		"romaji": "wazamashin06"
+	},
+	{
+		"id": 207,
+		"english": "TM07",
+		"japanese": "わざマシン０７",
+		"romaji": "wazamashin07"
+	},
+	{
+		"id": 208,
+		"english": "TM08",
+		"japanese": "わざマシン０８",
+		"romaji": "wazamashin08"
+	},
+	{
+		"id": 209,
+		"english": "TM09",
+		"japanese": "わざマシン０９",
+		"romaji": "wazamashin09"
+	},
+	{
+		"id": 210,
+		"english": "TM10",
+		"japanese": "わざマシン１０",
+		"romaji": "wazamashin10"
+	},
+	{
+		"id": 211,
+		"english": "TM11",
+		"japanese": "わざマシン１１",
+		"romaji": "wazamashin11"
+	},
+	{
+		"id": 212,
+		"english": "TM12",
+		"japanese": "わざマシン１２",
+		"romaji": "wazamashin12"
+	},
+	{
+		"id": 213,
+		"english": "TM13",
+		"japanese": "わざマシン１３",
+		"romaji": "wazamashin13"
+	},
+	{
+		"id": 214,
+		"english": "TM14",
+		"japanese": "わざマシン１４",
+		"romaji": "wazamashin14"
+	},
+	{
+		"id": 215,
+		"english": "TM15",
+		"japanese": "わざマシン１５",
+		"romaji": "wazamashin15"
+	},
+	{
+		"id": 216,
+		"english": "TM16",
+		"japanese": "わざマシン１６",
+		"romaji": "wazamashin16"
+	},
+	{
+		"id": 217,
+		"english": "TM17",
+		"japanese": "わざマシン１７",
+		"romaji": "wazamashin17"
+	},
+	{
+		"id": 218,
+		"english": "TM18",
+		"japanese": "わざマシン１８",
+		"romaji": "wazamashin18"
+	},
+	{
+		"id": 219,
+		"english": "TM19",
+		"japanese": "わざマシン１９",
+		"romaji": "wazamashin19"
+	},
+	{
+		"id": 220,
+		"english": "TM20",
+		"japanese": "わざマシン２０",
+		"romaji": "wazamashin20"
+	},
+	{
+		"id": 221,
+		"english": "TM21",
+		"japanese": "わざマシン２１",
+		"romaji": "wazamashin21"
+	},
+	{
+		"id": 222,
+		"english": "TM22",
+		"japanese": "わざマシン２２",
+		"romaji": "wazamashin22"
+	},
+	{
+		"id": 223,
+		"english": "TM23",
+		"japanese": "わざマシン２３",
+		"romaji": "wazamashin23"
+	},
+	{
+		"id": 224,
+		"english": "TM24",
+		"japanese": "わざマシン２４",
+		"romaji": "wazamashin24"
+	},
+	{
+		"id": 225,
+		"english": "TM25",
+		"japanese": "わざマシン２５",
+		"romaji": "wazamashin25"
+	},
+	{
+		"id": 226,
+		"english": "TM26",
+		"japanese": "わざマシン２６",
+		"romaji": "wazamashin26"
+	},
+	{
+		"id": 227,
+		"english": "TM27",
+		"japanese": "わざマシン２７",
+		"romaji": "wazamashin27"
+	},
+	{
+		"id": 228,
+		"english": "TM28",
+		"japanese": "わざマシン２８",
+		"romaji": "wazamashin28"
+	},
+	{
+		"id": 229,
+		"english": "TM29",
+		"japanese": "わざマシン２９",
+		"romaji": "wazamashin29"
+	},
+	{
+		"id": 230,
+		"english": "TM30",
+		"japanese": "わざマシン３０",
+		"romaji": "wazamashin30"
+	},
+	{
+		"id": 231,
+		"english": "TM31",
+		"japanese": "わざマシン３１",
+		"romaji": "wazamashin31"
+	},
+	{
+		"id": 232,
+		"english": "TM32",
+		"japanese": "わざマシン３２",
+		"romaji": "wazamashin32"
+	},
+	{
+		"id": 233,
+		"english": "TM33",
+		"japanese": "わざマシン３３",
+		"romaji": "wazamashin33"
+	},
+	{
+		"id": 234,
+		"english": "TM34",
+		"japanese": "わざマシン３４",
+		"romaji": "wazamashin34"
+	},
+	{
+		"id": 235,
+		"english": "TM35",
+		"japanese": "わざマシン３５",
+		"romaji": "wazamashin35"
+	},
+	{
+		"id": 236,
+		"english": "TM36",
+		"japanese": "わざマシン３６",
+		"romaji": "wazamashin36"
+	},
+	{
+		"id": 237,
+		"english": "TM37",
+		"japanese": "わざマシン３７",
+		"romaji": "wazamashin37"
+	},
+	{
+		"id": 238,
+		"english": "TM38",
+		"japanese": "わざマシン３８",
+		"romaji": "wazamashin38"
+	},
+	{
+		"id": 239,
+		"english": "TM39",
+		"japanese": "わざマシン３９",
+		"romaji": "wazamashin39"
+	},
+	{
+		"id": 240,
+		"english": "TM40",
+		"japanese": "わざマシン４０",
+		"romaji": "wazamashin40"
+	},
+	{
+		"id": 241,
+		"english": "TM41",
+		"japanese": "わざマシン４１",
+		"romaji": "wazamashin41"
+	},
+	{
+		"id": 242,
+		"english": "TM42",
+		"japanese": "わざマシン４２",
+		"romaji": "wazamashin42"
+	},
+	{
+		"id": 243,
+		"english": "TM43",
+		"japanese": "わざマシン４３",
+		"romaji": "wazamashin43"
+	},
+	{
+		"id": 244,
+		"english": "TM44",
+		"japanese": "わざマシン４４",
+		"romaji": "wazamashin44"
+	},
+	{
+		"id": 245,
+		"english": "TM45",
+		"japanese": "わざマシン４５",
+		"romaji": "wazamashin45"
+	},
+	{
+		"id": 246,
+		"english": "TM46",
+		"japanese": "わざマシン４６",
+		"romaji": "wazamashin46"
+	},
+	{
+		"id": 247,
+		"english": "TM47",
+		"japanese": "わざマシン４７",
+		"romaji": "wazamashin47"
+	},
+	{
+		"id": 248,
+		"english": "TM48",
+		"japanese": "わざマシン４８",
+		"romaji": "wazamashin48"
+	},
+	{
+		"id": 249,
+		"english": "TM49",
+		"japanese": "わざマシン４９",
+		"romaji": "wazamashin49"
+	},
+	{
+		"id": 250,
+		"english": "TM50",
+		"japanese": "わざマシン５０",
+		"romaji": "wazamashin50"
+	},
+	{
+		"id": 251,
+		"english": "TM51",
+		"japanese": "わざマシン５１",
+		"romaji": "wazamashin51"
+	},
+	{
+		"id": 252,
+		"english": "TM52",
+		"japanese": "わざマシン５２",
+		"romaji": "wazamashin52"
+	},
+	{
+		"id": 253,
+		"english": "TM53",
+		"japanese": "わざマシン５３",
+		"romaji": "wazamashin53"
+	},
+	{
+		"id": 254,
+		"english": "TM54",
+		"japanese": "わざマシン５４",
+		"romaji": "wazamashin54"
+	},
+	{
+		"id": 255,
+		"english": "TM55",
+		"japanese": "わざマシン５５",
+		"romaji": "wazamashin55"
+	}
+]
