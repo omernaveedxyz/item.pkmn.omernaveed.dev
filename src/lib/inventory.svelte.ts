@@ -26,13 +26,16 @@ function empty(size: number): Storage {
 	return Array.from({ length: size }, () => null);
 }
 
+// Keeps one entry per item. Duplicate entries merge into the first one, capped at MAX_COUNT.
 function clean(value: unknown, size: number): Storage {
 	const out = empty(size);
 	if (!Array.isArray(value)) return out;
 	value.slice(0, size).forEach((slot, i) => {
-		if (slot && ITEMS_BY_ID.has(slot.itemId) && slot.count > 0) {
-			out[i] = { itemId: slot.itemId, count: clampCount(slot.count) };
-		}
+		if (!slot || !ITEMS_BY_ID.has(slot.itemId) || slot.count <= 0) return;
+		const count = clampCount(slot.count);
+		const stack = out.find((s): s is Slot => s?.itemId === slot.itemId);
+		if (stack) stack.count = Math.min(MAX_COUNT, stack.count + count);
+		else out[i] = { itemId: slot.itemId, count };
 	});
 	return out;
 }
@@ -73,22 +76,20 @@ class Inventory {
 		return this.get(loc).reduce((n, slot) => (slot?.itemId === itemId ? n + slot.count : n), 0);
 	}
 
-	// Fills existing stacks first, then empty slots. Returns the amount that did not fit.
+	// Grows the item's single stack first, then opens one new slot. Returns the amount that did not fit.
 	add(loc: Location, itemId: number, count = 1): number {
 		const storage = this.get(loc);
+		const stack = storage.find((slot): slot is Slot => slot?.itemId === itemId);
 		let left = count;
-		for (const slot of storage) {
-			if (left <= 0) break;
-			if (slot?.itemId === itemId && slot.count < MAX_COUNT) {
-				const n = Math.min(left, MAX_COUNT - slot.count);
-				slot.count += n;
-				left -= n;
-			}
-		}
-		for (let i = 0; i < storage.length && left > 0; i++) {
-			if (!storage[i]) {
+		if (stack) {
+			const n = Math.min(left, MAX_COUNT - stack.count);
+			stack.count += n;
+			left -= n;
+		} else {
+			const index = storage.indexOf(null);
+			if (index !== -1) {
 				const n = Math.min(left, MAX_COUNT);
-				storage[i] = { itemId, count: n };
+				storage[index] = { itemId, count: n };
 				left -= n;
 			}
 		}
@@ -98,7 +99,7 @@ class Inventory {
 
 	put(ref: SlotRef, itemId: number, count: number): boolean {
 		const storage = this.get(ref.loc);
-		if (storage[ref.index]) return false;
+		if (storage[ref.index] || storage.some((slot) => slot?.itemId === itemId)) return false;
 		storage[ref.index] = { itemId, count: clampCount(count) };
 		this.save();
 		return true;
@@ -128,10 +129,33 @@ class Inventory {
 	}
 
 	// Swaps two slots, within a storage or across bag and PC. Empty slots move too.
+	// Across storages, a stack whose item already has an entry in the target merges into that entry.
+	// Any leftover stays in the source slot. Other cross-storage swaps that would leave two entries
+	// of one item in a storage are refused.
 	move(from: SlotRef, to: SlotRef) {
 		if (from.loc === to.loc && from.index === to.index) return;
 		const source = this.get(from.loc);
 		const target = this.get(to.loc);
+		const moving = source[from.index];
+		const displaced = target[to.index];
+		if (from.loc !== to.loc && moving) {
+			const existing = target.find((slot): slot is Slot => slot?.itemId === moving.itemId);
+			if (existing) {
+				const n = Math.min(moving.count, MAX_COUNT - existing.count);
+				existing.count += n;
+				if (n === moving.count) source[from.index] = null;
+				else moving.count -= n;
+				this.save();
+				return;
+			}
+		}
+		if (
+			from.loc !== to.loc &&
+			displaced &&
+			source.some((slot, i) => i !== from.index && slot?.itemId === displaced.itemId)
+		) {
+			return;
+		}
 		[source[from.index], target[to.index]] = [target[to.index], source[from.index]];
 		this.save();
 	}

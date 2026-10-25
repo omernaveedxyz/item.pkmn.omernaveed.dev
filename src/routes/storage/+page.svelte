@@ -16,8 +16,13 @@
 
 	function pick(item: Item) {
 		if (!picking) return;
-		inventory.put(picking, item.id, 1);
-		open = picking;
+		const existing = inventory.locationsOf(item.id).find((where) => where.loc === picking?.loc);
+		if (existing) {
+			open = { loc: existing.loc, index: existing.index };
+		} else {
+			inventory.put(picking, item.id, 1);
+			open = picking;
+		}
 		picking = null;
 	}
 </script>
