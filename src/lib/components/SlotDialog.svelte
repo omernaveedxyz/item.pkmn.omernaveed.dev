@@ -30,6 +30,11 @@
 		if (amount === 0) onclose();
 	}
 
+	function step(delta: number) {
+		const next = Math.min(MAX_COUNT, Math.max(0, (slot?.count ?? 0) + delta));
+		change(String(next));
+	}
+
 	function send() {
 		const left = inventory.transfer(ref, other);
 		message =
@@ -52,8 +57,9 @@
 			<p class="muted">{item.english}</p>
 		</div>
 
-		<label class="qty">
-			COUNT
+		<div class="qty">
+			<span>COUNT</span>
+			<button class="btn" aria-label="Decrease count" onclick={() => step(-1)}>-</button>
 			<input
 				class="field small"
 				type="number"
@@ -62,7 +68,8 @@
 				value={count}
 				oninput={(e) => change(e.currentTarget.value)}
 			/>
-		</label>
+			<button class="btn" aria-label="Increase count" onclick={() => step(1)}>+</button>
+		</div>
 
 		<div class="actions">
 			<button class="btn" onclick={send}>SEND TO {label(other)}</button>
